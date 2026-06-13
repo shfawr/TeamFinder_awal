@@ -1,0 +1,52 @@
+[2026-06-13 20:13:49] [INFO] [SERVER] Server running on port 8000 (HTTP/WS)
+[2026-06-13 20:13:49] [INFO] [SERVER] Open in browser: http://localhost:8000/
+[2026-06-13 20:13:58] [NET] [HTTP] Served index.html -> 200 OK
+[2026-06-13 20:13:58] [NET] [HTTP] Served style.css -> 200 OK
+[2026-06-13 20:13:58] [NET] [HTTP] Served client.js -> 200 OK
+[2026-06-13 20:14:07] [NET] [SERVER] WebSocket connection handshake completed.
+[2026-06-13 20:14:07] [INFO] [NET] Received frame: {"type":"login","username":"shifa","password":"123"}
+[2026-06-13 20:14:10] [NET] [SERVER] WebSocket connection handshake completed.
+[2026-06-13 20:14:10] [INFO] [NET] Received frame: {"type":"register","username":"shifa","password":"123"}
+[2026-06-13 20:14:10] [DB] [DB] Registered user: shifa
+[2026-06-13 20:14:13] [NET] [SERVER] WebSocket connection handshake completed.
+[2026-06-13 20:14:13] [INFO] [NET] Received frame: {"type":"login","username":"shifa","password":"123"}
+[2026-06-13 20:14:13] [INFO] [AUTH] User logged in: shifa (MMR: 1000)
+[2026-06-13 20:14:13] [INFO] [NET] Received frame: {"type":"get_projects"}
+[2026-06-13 20:14:14] [INFO] [NET] Received frame: {"type":"join_room","room_name":"General"}
+[2026-06-13 20:14:14] [INFO] [ROOM] shifa joined room: General
+[2026-06-13 20:14:18] [NET] [HTTP] Served index.html -> 200 OK
+[2026-06-13 20:14:19] [NET] [HTTP] Served style.css -> 200 OK
+[2026-06-13 20:14:19] [NET] [HTTP] Served client.js -> 200 OK
+[2026-06-13 20:14:26] [NET] [SERVER] WebSocket connection handshake completed.
+[2026-06-13 20:14:26] [INFO] [NET] Received frame: {"type":"login","username":"dyah","password":"123"}
+[2026-06-13 20:14:29] [NET] [SERVER] WebSocket connection handshake completed.
+[2026-06-13 20:14:29] [INFO] [NET] Received frame: {"type":"register","username":"dyah","password":"123"}
+[2026-06-13 20:14:29] [DB] [DB] Registered user: dyah
+[2026-06-13 20:14:36] [NET] [SERVER] WebSocket connection handshake completed.
+[2026-06-13 20:14:36] [INFO] [NET] Received frame: {"type":"login","username":"dyah","password":"123"}
+[2026-06-13 20:14:37] [INFO] [AUTH] User logged in: dyah (MMR: 1000)
+[2026-06-13 20:14:37] [INFO] [NET] Received frame: {"type":"get_projects"}
+[2026-06-13 20:14:37] [INFO] [NET] Received frame: {"type":"join_room","room_name":"General"}
+[2026-06-13 20:14:37] [INFO] [ROOM] dyah joined room: General
+[2026-06-13 20:14:45] [INFO] [NET] Received frame: {"type":"join_room","room_name":"Gaming"}
+[2026-06-13 20:14:45] [INFO] [ROOM] shifa left room: General
+[2026-06-13 20:14:45] [INFO] [ROOM] shifa joined room: Gaming
+[2026-06-13 20:14:47] [INFO] [NET] Received frame: {"type":"join_room","room_name":"College Chat"}
+[2026-06-13 20:14:47] [INFO] [ROOM] shifa left room: Gaming
+[2026-06-13 20:14:47] [INFO] [ROOM] shifa joined room: College Chat
+[2026-06-13 20:15:51] [INFO] [NET] Received frame: {"type":"create_project","title":"PKM KC","description":"yang niat aja","required_skill":"niat tinggi, python, kemauan yang kuat"}
+[2026-06-13 20:16:01] [INFO] [NET] Received frame: {"type":"request_join_project","project_id":1}
+[2026-06-13 20:16:10] [INFO] [NET] Received frame: {"type":"list_join_requests"}
+[2026-06-13 20:16:12] [INFO] [NET] Received frame: {"type":"resolve_join_request","request_id":1,"decision":"accepted"}
+[2026-06-13 20:16:12] [INFO] [NET] Received frame: {"type":"list_join_requests"}
+[2026-06-13 20:16:12] [INFO] [NET] Received frame: {"type":"list_join_requests"}
+[2026-06-13 20:16:12] [INFO] [NET] Received frame: {"type":"join_room","room_name":"project-1"}
+[2026-06-13 20:16:12] [INFO] [ROOM] shifa left room: College Chat
+[2026-06-13 20:16:12] [INFO] [ROOM] shifa joined room: project-1
+[2026-06-13 20:16:12] [INFO] [NET] Received frame: {"type":"join_room","room_name":"project-1"}
+[2026-06-13 20:16:12] [INFO] [ROOM] dyah left room: General
+[2026-06-13 20:16:12] [INFO] [ROOM] dyah joined room: project-1
+[2026-06-13 20:16:15] [INFO] [NET] Received frame: {"type":"join_room","room_name":"project-1"}
+[2026-06-13 20:16:15] [INFO] [ROOM] shifa left room: project-1
+[2026-06-13 20:16:15] [INFO] [ROOM] shifa joined room: project-1
+[2026-06-13 20:16:24] [INFO] [NET] Received frame: {"type":"rename_project_room","project_id":1,"new_room_name":"PKM KC"}
